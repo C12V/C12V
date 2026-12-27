@@ -31,6 +31,7 @@ Engenheiro de Software focado em algoritmos de fronteira (SOTA), motores de sist
 | **E-Graph EqSat Studio** | JS / SVG | Superotimizador de compilador baseado em **E-Graphs & Equality Saturation** com hashcons, congruence closure, extração por custo e grafo SVG. | [Código](https://github.com/C12V/egraph-eqsat-studio) · [Abrir app](https://c12v.github.io/egraph-eqsat-studio/) |
 | **RedactProof PNG** | JS / WebCrypto | Tarja seletiva criptograficamente verificável em **PNG único** (codec RGB-8 canônico, chunk `mkPr`, Salted Quadtree Merkle, ECDSA P-256 e re-tarjamento A→B→C). | [Código](https://github.com/C12V/redact-proof-png) · [Abrir app](https://c12v.github.io/redact-proof-png/) |
 | **Vocal Formant Lab** | JS / WebAudio | Micro-acústica vocal ao vivo: YIN Pitch, Jitter/Shimmer/HNR (Boersma/Hann), formantes LPC (Levinson-Durbin/Durand-Kerner) e trapézio vocálico PT-BR/EN. | [Código](https://github.com/C12V/vocal-formant-lab) · [Abrir app](https://c12v.github.io/vocal-formant-lab/) |
+| **Passa na Porta?** | JS / Canvas | Planejador de movimento de móveis em $SE(2)$ no navegador: EDT exato (Felzenszwalb-Huttenlocher), SAT, A* em espaço de configuração, problema do sofá e auditoria NBR 9050 / ADA. | [Código](https://github.com/C12V/passa-na-porta) · [Abrir app](https://c12v.github.io/passa-na-porta/) |
 
 ### Aplicações Web — Uso Diário (Offline-First, Vercel & GitHub Pages)
 | Projeto | O que faz | Links |
@@ -105,7 +106,7 @@ Software Engineer building frontier SOTA systems in zero-dependency C++20/AVX2, 
 - **[mlkem-fips203-py](https://github.com/C12V/mlkem-fips203-py):** Pure Python 3 NIST FIPS 203 ML-KEM + RFC 7748 X25519 + IETF X-Wing hybrid (verified byte-for-byte against official ACVP & CFRG KATs) + streaming `MLKMV2` vault.
 - **[trace-whatif-cpp](https://github.com/C12V/trace-whatif-cpp):** Counterfactual p99 critical-path engine (Hasse poset DAG, hedged requests, Monte Carlo, OTLP/Jaeger/Zipkin SAX parser, `1.28M spans/s`).
 - **[sql-iso-prover](https://github.com/C12V/sql-iso-prover):** Static DSG SQL isolation anomaly prover (Write Skew, Phantom, Lost Update, N-cycle Deadlock, Bellman-Ford difference logic, live `threading.Barrier` reproducer).
-- **Interactive Web Studios:** [Eg-walker Studio](https://c12v.github.io/egwalker-studio/) · [E-Graph EqSat Studio](https://c12v.github.io/egraph-eqsat-studio/) · [RedactProof PNG](https://c12v.github.io/redact-proof-png/) · [Vocal Formant Lab](https://c12v.github.io/vocal-formant-lab/) · [Full Portfolio Portal](https://c12v.github.io/)
+- **Interactive Web Studios:** [Eg-walker Studio](https://c12v.github.io/egwalker-studio/) · [E-Graph EqSat Studio](https://c12v.github.io/egraph-eqsat-studio/) · [RedactProof PNG](https://c12v.github.io/redact-proof-png/) · [Vocal Formant Lab](https://c12v.github.io/vocal-formant-lab/) · [Passa na Porta? (SE(2) Motion Planner)](https://c12v.github.io/passa-na-porta/) · [Full Portfolio Portal](https://c12v.github.io/)
 
 ### Contact
 - Portal: [c12v.github.io](https://c12v.github.io/) · GitHub: [@C12V](https://github.com/C12V)
