@@ -3,9 +3,9 @@
 # Carlos (`C12V`)
 
 **Engenheiro de Software | Software Engineer**  
-Sistemas (C++20), Backend (Java, Spring Boot, Python) e Aplicações Web Offline-First
+Sistemas (C++20), Criptografia & Verificação (Python 3), Backend (Java/Spring) e Aplicações Web Offline-First
 
-[Português](#português) · [English](#english)
+[Portal Interativo (c12v.github.io)](https://c12v.github.io/) · [Português](#português) · [English](#english)
 
 </div>
 
@@ -14,14 +14,28 @@ Sistemas (C++20), Backend (Java, Spring Boot, Python) e Aplicações Web Offline
 ## Português
 
 ### Sobre
-Engenheiro de Software focado em construir ferramentas práticas de engenharia, backends enxutos e aplicações web que rodam direto no navegador sem cadastro nem dependências desnecessárias (prontas para Vercel com headers de segurança estritos e GitHub Pages).
+Engenheiro de Software focado em algoritmos de fronteira (SOTA), motores de sistemas em C++20 sem dependências externas, verificação estática e criptografia pós-quântica em Python 3, e aplicações web 100% offline com hardening de segurança para Vercel e GitHub Pages.
 
 ### Tecnologias
-`Java` · `Spring Boot` · `C++20` · `Python 3` · `SQLite` · `HTML5` · `CSS3` · `JavaScript` · `Git` · `Vercel`
+`C++20` · `AVX2` · `Python 3` · `Java` · `Spring Boot` · `SQLite` · `HTML5` · `CSS3` · `JavaScript` · `WebCrypto` · `WebAudio` · `Vercel`
+
+### Pesquisa Aplicada, SOTA & Invenções (2024–2026)
+| Projeto | Stack | Destaque Técnico | Links |
+| --- | --- | --- | --- |
+| **RaBitQ HNSW** | C++20 / AVX2 | Extended $B$-bit RaBitQ (SIGMOD 2025), FWHT $O(D\log D)$, IVF k-means++ e AVX2 FastScan (`0.9195` Recall@10 sem rerank em `0.94 MiB`, `10.3k QPS`). | [Repositório](https://github.com/C12V/rabitq-hnsw-cpp) |
+| **BitNet b1.58 Engine** | C++20 / AVX2 | Treinamento STE QAT + inferência ternária 1.58-bit (`SubLN`, `ReLU²`, `I2_S`/`Base3`, kernels `vpshufb` TL1 com zero multiplicadores a `3.070 tok/s`). | [Repositório](https://github.com/C12V/bitnet-158-cpp) |
+| **ML-KEM FIPS 203 & X-Wing** | Python 3 | Implementação pura validada byte a byte nos KATs oficiais **NIST ACVP FIPS 203** (512/768/1024), **RFC 7748 X25519**, **IETF X-Wing** e cofre streaming `MLKMV2`. | [Repositório](https://github.com/C12V/mlkem-fips203-py) |
+| **Trace What-If C++** | C++20 | Caminho crítico contrafactual por diagrama de Hasse, efeito sombra, Hedged Requests, Monte Carlo, parser SAX (OTLP/Jaeger/Zipkin), DDSketch e $C_{\text{arrival}}$ (`1,28M spans/s`). | [Repositório](https://github.com/C12V/trace-whatif-cpp) |
+| **SQL Isolation Prover** | Python 3 | Provador estático de Write Skew, Phantom, Lost Update e Deadlock via Static DSG, Bellman-Ford Difference Logic, CTEs, perfis de SGBD e reprodutor `threading.Barrier`. | [Repositório](https://github.com/C12V/sql-iso-prover) |
+| **Eg-walker Studio** | JS / SVG | Estúdio interativo do algoritmo local-first **Eg-walker** (EuroSys 2025) com 3 peers online/offline, DAG causal SVG e fuzz de convergência. | [Código](https://github.com/C12V/egwalker-studio) · [Abrir app](https://c12v.github.io/egwalker-studio/) |
+| **E-Graph EqSat Studio** | JS / SVG | Superotimizador de compilador baseado em **E-Graphs & Equality Saturation** com hashcons, congruence closure, extração por custo e grafo SVG. | [Código](https://github.com/C12V/egraph-eqsat-studio) · [Abrir app](https://c12v.github.io/egraph-eqsat-studio/) |
+| **RedactProof PNG** | JS / WebCrypto | Tarja seletiva criptograficamente verificável em **PNG único** (codec RGB-8 canônico, chunk `mkPr`, Salted Quadtree Merkle, ECDSA P-256 e re-tarjamento A→B→C). | [Código](https://github.com/C12V/redact-proof-png) · [Abrir app](https://c12v.github.io/redact-proof-png/) |
+| **Vocal Formant Lab** | JS / WebAudio | Micro-acústica vocal ao vivo: YIN Pitch, Jitter/Shimmer/HNR (Boersma/Hann), formantes LPC (Levinson-Durbin/Durand-Kerner) e trapézio vocálico PT-BR/EN. | [Código](https://github.com/C12V/vocal-formant-lab) · [Abrir app](https://c12v.github.io/vocal-formant-lab/) |
 
 ### Aplicações Web — Uso Diário (Offline-First, Vercel & GitHub Pages)
 | Projeto | O que faz | Links |
 | --- | --- | --- |
+| **Portal Interativo C12V** | Catálogo pesquisável e filtrável de todos os projetos com links diretos para demos ao vivo. | [Código](https://github.com/C12V/C12V.github.io) · [Abrir portal](https://c12v.github.io/) |
 | **Racha Conta** | Divisor de despesas de viagem/churrasco que calcula o menor número de transferências PIX em centavos inteiros. | [Código](https://github.com/C12V/racha-conta-web) · [Abrir app](https://c12v.github.io/racha-conta-web/) |
 | **Simula SAC & Price** | Comparador visual de financiamentos SAC vs Price com amortização extra e gráficos SVG de economia de juros. | [Código](https://github.com/C12V/simula-sac-price) · [Abrir app](https://c12v.github.io/simula-sac-price/) |
 | **Radar de Assinaturas** | Painel de custo anual de assinaturas com simulador de cortes e alertas `.ics` de renovação. | [Código](https://github.com/C12V/radar-assinaturas) · [Abrir app](https://c12v.github.io/radar-assinaturas/) |
@@ -75,6 +89,7 @@ Engenheiro de Software focado em construir ferramentas práticas de engenharia, 
 | **Front-end — Projetos e Estudos** | Interfaces e exercícios nas frentes Pelos & Patas, Fisioterapia Digital e aplicações web. | HTML5, CSS3, JavaScript | [Repositório](https://github.com/C12V/frontend-projetos-estudos) |
 
 ### Contato
+- Portal: [c12v.github.io](https://c12v.github.io/)
 - GitHub: [@C12V](https://github.com/C12V)
 
 ---
@@ -82,13 +97,15 @@ Engenheiro de Software focado em construir ferramentas práticas de engenharia, 
 ## English
 
 ### About
-Software Engineer focused on practical developer tools, systems software, lean backends, and zero-dependency offline-first web apps (Vercel security-hardened and GitHub Pages ready).
+Software Engineer building frontier SOTA systems in zero-dependency C++20/AVX2, post-quantum cryptography and static verification in Python 3, Java/Spring backends, and security-hardened offline-first web apps (Vercel & GitHub Pages).
 
-### Highlights
-- **Everyday Web Apps (14 live):** [Racha Conta](https://c12v.github.io/racha-conta-web/), [Simula SAC & Price](https://c12v.github.io/simula-sac-price/), [Radar de Assinaturas](https://c12v.github.io/radar-assinaturas/), [MemoCards SM-2](https://c12v.github.io/memo-cards-sm2/), [Cardápio & Mercado](https://c12v.github.io/cardapio-mercado/), [Caderno de Receitas](https://c12v.github.io/caderno-receitas-pro/), [Foco & Som Ambiente](https://c12v.github.io/foco-som-ambiente/), [Casa & Carro](https://c12v.github.io/casa-carro-alertas/), [Roteiro de Viagem](https://c12v.github.io/roteiro-viagem/), [Estante & Leitura](https://c12v.github.io/estante-leitura/), [Conversor Esperto](https://c12v.github.io/conversor-esperto/), [Currículo Pronto](https://c12v.github.io/curriculo-pronto/), [Finanças Pessoais PWA](https://c12v.github.io/financas-pessoais-pwa/).
-- **Systems & CLI (C++20):** [cdc-dedup](https://github.com/C12V/cdc-dedup), [benchstat-cpp](https://github.com/C12V/benchstat-cpp), [logdrain-cli](https://github.com/C12V/logdrain-cli), [csv-duck](https://github.com/C12V/csv-duck), [dir-sync-delta](https://github.com/C12V/dir-sync-delta), [json-struct-diff](https://github.com/C12V/json-struct-diff), [secret-entropy-scan](https://github.com/C12V/secret-entropy-scan), [merkle-audit](https://github.com/C12V/merkle-audit), [fastgrep-cpp](https://github.com/C12V/fastgrep-cpp).
-- **Backend, DevTools & Data (Python 3 & Web):** [vcr-http-proxy](https://github.com/C12V/vcr-http-proxy), [openapi-mock-serve](https://github.com/C12V/openapi-mock-serve), [sqlite-erd-doc](https://github.com/C12V/sqlite-erd-doc), [sql-mig-lint](https://github.com/C12V/sql-mig-lint), [py-arch-guard](https://github.com/C12V/py-arch-guard), [env-contract-cli](https://github.com/C12V/env-contract-cli), [git-changelog-gen](https://github.com/C12V/git-changelog-gen), [taskflow-api](https://github.com/C12V/taskflow-api), [devpulse-cli](https://github.com/C12V/devpulse-cli), [sql-explain-viz](https://c12v.github.io/sql-explain-viz/), [diff-merge-studio](https://c12v.github.io/diff-merge-studio/), [regex-railroad-lab](https://c12v.github.io/regex-railroad-lab/), [algoritmo-viz](https://c12v.github.io/algoritmo-viz/).
-- **Java & Spring Boot:** [tmdb-movie-search](https://github.com/C12V/tmdb-movie-search), [spring-boot-web-starter](https://github.com/C12V/spring-boot-web-starter).
+### Frontier SOTA & Original Systems
+- **[rabitq-hnsw-cpp](https://github.com/C12V/rabitq-hnsw-cpp):** SIGMOD 2025 Extended $B$-bit RaBitQ + FWHT + IVF k-means++ + AVX2 FastScan (`0.9195` Recall@10 no-rerank in `0.94 MiB`, `10.3k QPS`).
+- **[bitnet-158-cpp](https://github.com/C12V/bitnet-158-cpp):** BitNet b1.58 STE QAT trainer + zero-multiplier AVX2 `vpshufb` TL1 inference (`3,070 tok/s`).
+- **[mlkem-fips203-py](https://github.com/C12V/mlkem-fips203-py):** Pure Python 3 NIST FIPS 203 ML-KEM + RFC 7748 X25519 + IETF X-Wing hybrid (verified byte-for-byte against official ACVP & CFRG KATs) + streaming `MLKMV2` vault.
+- **[trace-whatif-cpp](https://github.com/C12V/trace-whatif-cpp):** Counterfactual p99 critical-path engine (Hasse poset DAG, hedged requests, Monte Carlo, OTLP/Jaeger/Zipkin SAX parser, `1.28M spans/s`).
+- **[sql-iso-prover](https://github.com/C12V/sql-iso-prover):** Static DSG SQL isolation anomaly prover (Write Skew, Phantom, Lost Update, N-cycle Deadlock, Bellman-Ford difference logic, live `threading.Barrier` reproducer).
+- **Interactive Web Studios:** [Eg-walker Studio](https://c12v.github.io/egwalker-studio/) · [E-Graph EqSat Studio](https://c12v.github.io/egraph-eqsat-studio/) · [RedactProof PNG](https://c12v.github.io/redact-proof-png/) · [Vocal Formant Lab](https://c12v.github.io/vocal-formant-lab/) · [Full Portfolio Portal](https://c12v.github.io/)
 
 ### Contact
-- GitHub: [@C12V](https://github.com/C12V)
+- Portal: [c12v.github.io](https://c12v.github.io/) · GitHub: [@C12V](https://github.com/C12V)
