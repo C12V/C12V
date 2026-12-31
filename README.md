@@ -3,7 +3,7 @@
 # Carlos (`C12V`)
 
 **Engenheiro de Software | Software Engineer**  
-Sistemas (C++20), Criptografia & Verificação (Python 3), Backend (Java/Spring) e Aplicações Web Offline-First
+Sistemas (C++20, Vulkan, AVX2), Criptografia & Verificação (Python 3), Backend (Java/Spring) e Aplicações Web Offline-First
 
 [Portal Interativo (c12v.github.io)](https://c12v.github.io/) · [LinkedIn](https://www.linkedin.com/in/carlos-moura-75588b2b6/) · [Português](#português) · [English](#english)
 
@@ -17,11 +17,12 @@ Sistemas (C++20), Criptografia & Verificação (Python 3), Backend (Java/Spring)
 Engenheiro de Software focado em algoritmos de fronteira (SOTA), motores de sistemas em C++20 sem dependências externas, verificação estática e criptografia pós-quântica em Python 3, e aplicações web 100% offline com hardening de segurança para Vercel e GitHub Pages.
 
 ### Tecnologias
-`C++20` · `AVX2` · `Python 3` · `Java` · `Spring Boot` · `SQLite` · `HTML5` · `CSS3` · `JavaScript` · `WebCrypto` · `WebAudio` · `Vercel`
+`C++20` · `Vulkan` · `SPIR-V` · `AVX2` · `Python 3` · `Java` · `Spring Boot` · `SQLite` · `HTML5` · `CSS3` · `JavaScript` · `WebCrypto` · `WebAudio` · `Vercel`
 
 ### Pesquisa Aplicada, SOTA & Invenções (2024–2026)
 | Projeto | Stack | Destaque Técnico | Links |
 | --- | --- | --- | --- |
+| **FFX Vulkan Neural Upscaler** | C++20 / Vulkan | Upscaling temporal neural com emissor SPIR-V nativo (zero dependências), ABI C FSR 3.1.2, 9 passes em VRAM (`DP4a`/`FP16`/`FP32`), zero-copy `VkImage`/`VkBuffer` (`1080p ~10.6 ms`, `+0.53 dB` OOD). | [Repositório](https://github.com/C12V/ffx-vulkan-neural-upscaler) |
 | **RaBitQ HNSW** | C++20 / AVX2 | Extended $B$-bit RaBitQ (SIGMOD 2025), FWHT $O(D\log D)$, IVF k-means++ e AVX2 FastScan (`0.9195` Recall@10 sem rerank em `0.94 MiB`, `10.3k QPS`). | [Repositório](https://github.com/C12V/rabitq-hnsw-cpp) |
 | **BitNet b1.58 Engine** | C++20 / AVX2 | Treinamento STE QAT + inferência ternária 1.58-bit (`SubLN`, `ReLU²`, `I2_S`/`Base3`, kernels `vpshufb` TL1 com zero multiplicadores a `3.070 tok/s`). | [Repositório](https://github.com/C12V/bitnet-158-cpp) |
 | **ML-KEM FIPS 203 & X-Wing** | Python 3 | Implementação pura validada byte a byte nos KATs oficiais **NIST ACVP FIPS 203** (512/768/1024), **RFC 7748 X25519**, **IETF X-Wing** e cofre streaming `MLKMV2`. | [Repositório](https://github.com/C12V/mlkem-fips203-py) |
@@ -103,6 +104,7 @@ Engenheiro de Software focado em algoritmos de fronteira (SOTA), motores de sist
 Software Engineer building frontier SOTA systems in zero-dependency C++20/AVX2, post-quantum cryptography and static verification in Python 3, Java/Spring backends, and security-hardened offline-first web apps (Vercel & GitHub Pages).
 
 ### Frontier SOTA & Original Systems
+- **[ffx-vulkan-neural-upscaler](https://github.com/C12V/ffx-vulkan-neural-upscaler):** Vulkan-first multi-precision neural temporal upscaler (`Vulkan-DP4a` / `FP16` / `FP32`) with in-memory SPIR-V emission, FSR 3.1.2 C ABI, 9-pass VRAM pipeline, and zero-copy `VkImage`/`VkBuffer` support (`1080p ~10.6 ms`, `+0.53 dB` OOD).
 - **[rabitq-hnsw-cpp](https://github.com/C12V/rabitq-hnsw-cpp):** SIGMOD 2025 Extended $B$-bit RaBitQ + FWHT + IVF k-means++ + AVX2 FastScan (`0.9195` Recall@10 no-rerank in `0.94 MiB`, `10.3k QPS`).
 - **[bitnet-158-cpp](https://github.com/C12V/bitnet-158-cpp):** BitNet b1.58 STE QAT trainer + zero-multiplier AVX2 `vpshufb` TL1 inference (`3,070 tok/s`).
 - **[mlkem-fips203-py](https://github.com/C12V/mlkem-fips203-py):** Pure Python 3 NIST FIPS 203 ML-KEM + RFC 7748 X25519 + IETF X-Wing hybrid (verified byte-for-byte against official ACVP & CFRG KATs) + streaming `MLKMV2` vault.
