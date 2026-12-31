@@ -5,7 +5,7 @@
 **Engenheiro de Software | Software Engineer**  
 Sistemas (C++20), Criptografia & Verificação (Python 3), Backend (Java/Spring) e Aplicações Web Offline-First
 
-[Portal Interativo (c12v.github.io)](https://c12v.github.io/) · [Português](#português) · [English](#english)
+[Portal Interativo (c12v.github.io)](https://c12v.github.io/) · [LinkedIn](https://www.linkedin.com/in/carlos-moura-75588b2b6/) · [Português](#português) · [English](#english)
 
 </div>
 
@@ -93,6 +93,7 @@ Engenheiro de Software focado em algoritmos de fronteira (SOTA), motores de sist
 ### Contato
 - Portal: [c12v.github.io](https://c12v.github.io/)
 - GitHub: [@C12V](https://github.com/C12V)
+- LinkedIn: [carlos-moura-75588b2b6](https://www.linkedin.com/in/carlos-moura-75588b2b6/)
 
 ---
 
@@ -110,4 +111,4 @@ Software Engineer building frontier SOTA systems in zero-dependency C++20/AVX2, 
 - **Interactive Web Studios:** [Eg-walker Studio](https://c12v.github.io/egwalker-studio/) · [E-Graph EqSat Studio](https://c12v.github.io/egraph-eqsat-studio/) · [RedactProof PNG](https://c12v.github.io/redact-proof-png/) · [Vocal Formant Lab](https://c12v.github.io/vocal-formant-lab/) · [Passa na Porta? (SE(2) Motion Planner)](https://c12v.github.io/passa-na-porta/) · [Full Portfolio Portal](https://c12v.github.io/)
 
 ### Contact
-- Portal: [c12v.github.io](https://c12v.github.io/) · GitHub: [@C12V](https://github.com/C12V)
+- Portal: [c12v.github.io](https://c12v.github.io/) · GitHub: [@C12V](https://github.com/C12V) · LinkedIn: [carlos-moura-75588b2b6](https://www.linkedin.com/in/carlos-moura-75588b2b6/)
