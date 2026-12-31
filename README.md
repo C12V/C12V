@@ -23,6 +23,8 @@ Engenheiro de Software focado em algoritmos de fronteira (SOTA), motores de sist
 | Projeto | Stack | Destaque Técnico | Links |
 | --- | --- | --- | --- |
 | **FFX Vulkan Neural Upscaler** | C++20 / Vulkan | Upscaling temporal neural com emissor SPIR-V nativo (zero dependências), ABI C FSR 3.1.2, 9 passes em VRAM (`DP4a`/`FP16`/`FP32`), zero-copy `VkImage`/`VkBuffer` (`1080p ~10.6 ms`, `+0.53 dB` OOD). | [Repositório](https://github.com/C12V/ffx-vulkan-neural-upscaler) |
+| **Plano Doc Studio** | JS / Canvas | Scanner SOTA no navegador (zero upload): Homografia Hartley DLT, proporção Zhang & He, Guided Filter $O(N)$, Sauvola integral $O(1)$, scrubber binário EXIF/GPS e PDF 1.4 multipágina. | [Código](https://github.com/C12V/plano-doc-studio) · [Abrir app](https://plano-doc-studio.vercel.app) |
+| **Faro Search** | C++20 / AVX2 | Buscador local híbrido sem dependências: Deflate/PDF/DOCX/ODT/EPUB nativos, StreamVByte AVX2 (`22,15 GB/s`), Block-Max WAND exato (`149 µs` p50), SymSpell e UI HTTP loopback. | [Repositório](https://github.com/C12V/faro-search) |
 | **RaBitQ HNSW** | C++20 / AVX2 | Extended $B$-bit RaBitQ (SIGMOD 2025), FWHT $O(D\log D)$, IVF k-means++ e AVX2 FastScan (`0.9195` Recall@10 sem rerank em `0.94 MiB`, `10.3k QPS`). | [Repositório](https://github.com/C12V/rabitq-hnsw-cpp) |
 | **BitNet b1.58 Engine** | C++20 / AVX2 | Treinamento STE QAT + inferência ternária 1.58-bit (`SubLN`, `ReLU²`, `I2_S`/`Base3`, kernels `vpshufb` TL1 com zero multiplicadores a `3.070 tok/s`). | [Repositório](https://github.com/C12V/bitnet-158-cpp) |
 | **ML-KEM FIPS 203 & X-Wing** | Python 3 | Implementação pura validada byte a byte nos KATs oficiais **NIST ACVP FIPS 203** (512/768/1024), **RFC 7748 X25519**, **IETF X-Wing** e cofre streaming `MLKMV2`. | [Repositório](https://github.com/C12V/mlkem-fips203-py) |
@@ -105,6 +107,8 @@ Software Engineer building frontier SOTA systems in zero-dependency C++20/AVX2, 
 
 ### Frontier SOTA & Original Systems
 - **[ffx-vulkan-neural-upscaler](https://github.com/C12V/ffx-vulkan-neural-upscaler):** Vulkan-first multi-precision neural temporal upscaler (`Vulkan-DP4a` / `FP16` / `FP32`) with in-memory SPIR-V emission, FSR 3.1.2 C ABI, 9-pass VRAM pipeline, and zero-copy `VkImage`/`VkBuffer` support (`1080p ~10.6 ms`, `+0.53 dB` OOD).
+- **[plano-doc-studio](https://github.com/C12V/plano-doc-studio)** ([Live App](https://plano-doc-studio.vercel.app)): Zero-upload browser document scanner (Hartley DLT homography, Zhang & He aspect-ratio recovery, $O(N)$ Guided Filter, $O(1)$ Integral Sauvola, binary EXIF/GPS scrubber, pure-JS multi-page PDF 1.4).
+- **[faro-search](https://github.com/C12V/faro-search):** Zero-dependency C++20/AVX2 local hybrid search engine (native RFC 1951 Deflate/PDF/DOCX/ODT/EPUB extractors, `22.15 GB/s` AVX2 StreamVByte, exact 128-doc Block-Max WAND, SymSpell, RRF, embedded loopback HTTP/1.1 UI).
 - **[rabitq-hnsw-cpp](https://github.com/C12V/rabitq-hnsw-cpp):** SIGMOD 2025 Extended $B$-bit RaBitQ + FWHT + IVF k-means++ + AVX2 FastScan (`0.9195` Recall@10 no-rerank in `0.94 MiB`, `10.3k QPS`).
 - **[bitnet-158-cpp](https://github.com/C12V/bitnet-158-cpp):** BitNet b1.58 STE QAT trainer + zero-multiplier AVX2 `vpshufb` TL1 inference (`3,070 tok/s`).
 - **[mlkem-fips203-py](https://github.com/C12V/mlkem-fips203-py):** Pure Python 3 NIST FIPS 203 ML-KEM + RFC 7748 X25519 + IETF X-Wing hybrid (verified byte-for-byte against official ACVP & CFRG KATs) + streaming `MLKMV2` vault.
